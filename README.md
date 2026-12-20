@@ -7,3 +7,5 @@ Python project for analyzing semiconductor UART logs
 - Created GitHub repository
 - Cloned repository to local machine
 - Practising Git commands
+-My Git revision practice - Day 1
+Learning Git: add, commit and push.
